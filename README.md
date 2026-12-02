@@ -17,6 +17,12 @@
 
 → [Шпаргалка для меня](CHEATSHEET.md) — как менять данные и где скачать готовые HTML
 
+## Знаки и метки
+
+Метка «Сделано IMIRON.RU» — `assets/images/marks/` (SVG, чёрный и белый вариант,
+правила использования — в README рядом). После сборки отдаётся с сайта:
+`https://imiron.ru/images/marks/made-in-imiron.svg`.
+
 ## Лицензия
 
 CC BY-SA 4.0 · [iMironRU](https://github.com/iMironRU)
